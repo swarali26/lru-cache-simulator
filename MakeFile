@@ -1,0 +1,9 @@
+CXX=g++
+CXXFLAGS=-std=c++17 -O2 -Wall
+TARGET=lru_sim
+
+$(TARGET): main.cpp lru_cache.hpp
+	$(CXX) $(CXXFLAGS) -o $(TARGET) main.cpp
+
+clean:
+	rm -f $(TARGET)
